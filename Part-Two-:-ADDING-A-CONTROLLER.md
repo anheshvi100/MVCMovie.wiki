@@ -12,8 +12,7 @@ When you run your application if you don't supply URL segments it will take you 
       
 The default controller is Home controller and the default action is index().
 
-3.What are two different ways to reach action methods with two or more parameters?
-  Describe how would you use each?
+3.What are two different ways to reach action methods with two or more parameters?  Describe how would you use each?
 
 Two ways to reach action methods with two or more parameters is by passing it through query strings and by
 passing parameters as route data. When we pass parameters through Query strings it automatically maps the named parameters from  the query string to parameters in your method
