@@ -14,6 +14,7 @@
 
 3.What are two different ways to reach action methods with two or more parameters?
   Describe how would you use each?
+
      Two ways to reach action methods with two or more parameters is by passing it through query strings and by
  passing parameters as route data.
  When we pass parameters through Query strings it automatically maps the named parameters from  the query string          in the address bar to parameters in your method
