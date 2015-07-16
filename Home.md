@@ -1,5 +1,7 @@
-Welcome to the MVCMovie !!!!!!!!!!
-Part one : Intro to MVC
+                                                Welcome to the MVCMovie 
+
+
+**Part one : Intro to MVC**
 
 1. What method in what class gets called when you run your application and it displays its first page?
 
