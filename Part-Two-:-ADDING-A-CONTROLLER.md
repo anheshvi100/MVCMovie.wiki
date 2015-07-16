@@ -10,14 +10,14 @@
          
 2.What are the default controller and action?
       
-      The default controller is Home controller and the default action is index().
+            The default controller is Home controller and the default action is index().
 
 3.What are two different ways to reach action methods with two or more parameters?
   Describe how would you use each?
 
      Two ways to reach action methods with two or more parameters is by passing it through query strings and by
  passing parameters as route data.
- When we pass parameters through Query strings it automatically maps the named parameters from  the query string          in the address bar to parameters in your method
+ When we pass parameters through Query strings it automatically maps the named parameters from  the query string           to parameters in your method
  When we pass parameters through route data, add a route to pass names and id  in parameters  as route data in the       url .In the App_Start\RouteConfig.cs  file, add the "Hello" route:
 
 
