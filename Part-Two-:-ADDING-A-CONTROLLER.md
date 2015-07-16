@@ -1,4 +1,4 @@
-1. Explain the default route in an MVC application (CONTROLLER,ACTION,in an ID).Give an example controller name,action name,and a Parameter?
+1.Explain the default route in an MVC application (CONTROLLER,ACTION,in an ID).Give an example controller name,action name,and a Parameter?
 
 When you run your application if you don't supply URL segments it will take you to default controller and action as specified in the default section. The first part of the url finds the controller class to execute and then the second part of url finds the action i.e the index method of the HelloWorldController to execute.
    
