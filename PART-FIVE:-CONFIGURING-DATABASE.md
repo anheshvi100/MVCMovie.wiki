@@ -7,4 +7,9 @@ Connection String is stored in web.config file.
 
 3)What is the format for a Connection string?
 
+The format for Connection String starts with 
+1)<add-name> specifies the name of the object context class.
+2)<Connection String>> specifies the localDB  database named  
+3)<provider name>
+
 
