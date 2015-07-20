@@ -1,3 +1,10 @@
 1) How does your DBContext derived class find the database?
+ 
+The Entity Framework looks for a connection string in the web.config file named the same as the object context   class .Entity Framework will default to using  LocalDB.
+
 2)Where are ConnectionStrings stored?
+Connection String is stored in web.config file.
+
 3)What is the format for a Connection string?
+
+
