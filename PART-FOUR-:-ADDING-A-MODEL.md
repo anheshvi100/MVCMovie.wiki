@@ -1,4 +1,4 @@
-1. What is a DBContext<Movie>?(use the c# names "generics" and "collection"
+1. What is a DBset<Movie>?(use the c# names "generics" and "collection"
  
 DBContext<Movie> represents a collection of all entities in the context of movie type.
 
