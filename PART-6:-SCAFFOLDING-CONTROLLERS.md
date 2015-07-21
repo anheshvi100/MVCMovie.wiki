@@ -6,7 +6,7 @@
 
 2 What is the razor directive to repeat each movie?
 
-   @foreach will repeat the commands for each movie.
+   
 
 3 In what folder is your database stored?
 
