@@ -10,4 +10,4 @@
 
 3 In what folder is your database stored?
 
-  The database is stored in the App_Data folder.
+  
