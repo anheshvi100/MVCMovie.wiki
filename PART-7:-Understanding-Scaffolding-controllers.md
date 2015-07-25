@@ -1,9 +1,9 @@
-1. Which HTTP verb is used to load the Edit Form?
+1.Which HTTP verb is used to load the Edit Form?
 
 HTTP get() is used to load the Edit Form.
 
 
-2.. Which HTTP verb is used to store the updates?
+2.Which HTTP verb is used to store the updates?
 
 HTTP post() is is used to store the updates.
 
