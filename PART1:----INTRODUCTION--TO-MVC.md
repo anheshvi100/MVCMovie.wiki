@@ -1,5 +1,4 @@
-                                         Welcome to the MVCMovie 
-
+                                      
 1.What method in what class gets called when you run your application and it displays its first page?
 
 In the class startup,public void Configuration(IAppBuilder app) is called when you run your application.
